@@ -17049,6 +17049,10 @@ pcall(function()
     end
 end)
 
+
+
+
+
 local class = require("class")
 local CCharacterBase = require("GameLua.GameCore.Framework.CharacterBase")
 local CBRPlayerCharacterBase = class(CCharacterBase, nil, BRPlayerCharacterBase)
